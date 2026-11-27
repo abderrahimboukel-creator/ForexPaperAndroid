@@ -1,1 +1,5 @@
-
+<resources>
+    <string name="app_name">Forex Paper Trading</string>
+    <string name="notification_channel">Paper Trading Service</string>
+    <string name="notification_running">Virtual trading service is running</string>
+</resources>
